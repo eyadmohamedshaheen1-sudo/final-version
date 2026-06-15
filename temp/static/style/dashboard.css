@@ -1,0 +1,113 @@
+/* ===== General ===== */
+body {
+  background: #0d1b2a;
+  color: #cbd5e1;
+  font-family: "Segoe UI", Tahoma, Verdana, sans-serif;
+  padding: 2rem;
+}
+h1 { text-align: center; margin-bottom: 1rem; color: #f97316; }
+
+/* ===== Back Button ===== */
+.back-home {
+  text-align: left;
+  margin-bottom: 2rem;
+}
+
+#back-btn {
+  background-color: #0ea5e9;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+#back-btn:hover { background-color: #0284c7; transform: scale(1.05); }
+
+/* ===== GPA Boxes ===== */
+.gpa-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.gpa-box {
+  background: rgba(30, 58, 138, 0.9);
+  border: 2px solid #f97316;
+  border-radius: 15px;
+  padding: 1.5rem;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.gpa-box:hover { transform: scale(1.03); }
+
+.gpa-title { color: #f97316; font-size: 1.3rem; margin-bottom: 1rem; }
+.gpa-value { font-size: 2rem; font-weight: 700; color: #38bdf8; margin-bottom: 1rem; }
+
+/* ===== Progress Bar ===== */
+.progress-bar {
+  background: rgba(249, 115, 22, 0.2);
+  border-radius: 12px;
+  height: 15px;
+  overflow: hidden;
+}
+.progress {
+  background: #f97316;
+  height: 100%;
+  width: 0%;
+  border-radius: 12px;
+  transition: width 1s ease;
+}
+
+/* ===== Chart ===== */
+canvas {
+  background: rgba(13, 27, 42, 0.9);
+  border: 2px solid #f97316;
+  border-radius: 15px;
+  padding: 1rem;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+  max-width: 100%;
+  margin-top: 2rem;
+}
+
+/* ===== Grades Expand ===== */
+.grades-preview { font-weight: 600; }
+.grades-list { margin-top: 1rem; text-align: left; display: none; }
+.grades-list div { padding: 0.3rem 0; border-bottom: 1px solid rgba(255,255,255,0.2); }
+.gpa-box.expanded { transform: scale(1.05); z-index: 10; }
+.gpa-box.expanded .grades-list { display: block; }
+.gpa-container.dimmed .gpa-box:not(.expanded) { opacity: 0.5; transform: scale(0.95); }
+
+/* ===== Alarm Box ===== */
+.alarm-box { position: relative; }
+.alarm-number {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #0284c7;
+  margin: 0.5rem 0;
+}
+.alarm-warning {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  background: #f97316;
+  color: #fff;
+  font-weight: 700;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.9rem;
+  cursor: pointer;
+  box-shadow: 0 0 6px rgba(0,0,0,0.4);
+}

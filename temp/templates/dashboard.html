@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Progress Dashboard</title>
+  <link rel="stylesheet" href="/static/style/dashboard.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- زر العودة على الشمال -->
+  <div class="back-home">
+    <button id="back-btn">← Back to Home</button>
+  </div>
+
+  <h1>GPA Dashboard</h1>
+
+  <div class="gpa-container">
+    <div class="gpa-box">
+      <div class="gpa-title">SGPA</div>
+      <div class="gpa-value" id="sgpa">-</div>
+    </div>
+
+    <div class="gpa-box">
+      <div class="gpa-title">CGPA</div>
+      <div class="gpa-value" id="cgpa">-</div>
+      <div class="progress-bar">
+        <div class="progress" id="cgpa-progress"></div>
+      </div>
+    </div>
+
+    <div class="gpa-box" id="grades-box">
+      <div class="gpa-title">Grades</div>
+      <div class="grades-preview">Loading...</div>
+      <div class="grades-list hidden"></div>
+    </div>
+
+    <!-- Alarm Box -->
+    <div class="gpa-box alarm-box">
+      <div class="gpa-title">Alarms</div>
+      <div class="alarm-number" id="alarm1">0</div>
+      <div class="alarm-warning" title="Warning: If you reach 5 alarms, you will be dismissed according to university regulations.">!</div>
+    </div>
+  </div>
+
+  <canvas id="gpaChart" height="150"></canvas>
+
+  <!-- JS مرة واحدة بس في الآخر -->
+  <script src="/static/scripts/dashboard.js"></script>
+</body>
+</html>

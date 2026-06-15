@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course Schedule | Academic Guide</title>
+  <link rel="stylesheet" href="/static/style/schedule.css" />
+</head>
+<body>
+  <button class="back-home" onclick="window.location.href='/choose-resolution'">← Back</button>
+
+  <div class="page-header">
+    <img src="/static/image/new-logo.png" alt="Delta University Logo" class="logo" />
+    <h1>My <span>Weekly Schedule</span></h1>
+    <p class="subtitle">Organize your courses across the week</p>
+  </div>
+
+  <!-- Add Course to Schedule -->
+  <div class="add-section">
+    <h2>Add Course to Schedule</h2>
+    <div class="add-form">
+      <select id="course-select">
+        <option value="">-- Select Course --</option>
+      </select>
+      <select id="day-select">
+        <option value="">-- Select Day --</option>
+        <option value="Sunday">Sunday</option>
+        <option value="Monday">Monday</option>
+        <option value="Tuesday">Tuesday</option>
+        <option value="Wednesday">Wednesday</option>
+        <option value="Thursday">Thursday</option>
+      </select>
+      <select id="time-select">
+        <option value="">-- Select Time --</option>
+        <option value="8:00 AM">8:00 AM</option>
+        <option value="9:00 AM">9:00 AM</option>
+        <option value="10:00 AM">10:00 AM</option>
+        <option value="11:00 AM">11:00 AM</option>
+        <option value="12:00 PM">12:00 PM</option>
+        <option value="1:00 PM">1:00 PM</option>
+        <option value="2:00 PM">2:00 PM</option>
+        <option value="3:00 PM">3:00 PM</option>
+        <option value="4:00 PM">4:00 PM</option>
+        <option value="5:00 PM">5:00 PM</option>
+      </select>
+      <input type="text" id="room-input" placeholder="Room (optional)" />
+      <button id="add-btn">Add</button>
+    </div>
+    <div id="add-msg"></div>
+  </div>
+
+  <!-- Weekly Schedule Table -->
+  <div class="schedule-wrapper">
+    <table class="schedule-table">
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>Sunday</th>
+          <th>Monday</th>
+          <th>Tuesday</th>
+          <th>Wednesday</th>
+          <th>Thursday</th>
+        </tr>
+      </thead>
+      <tbody id="schedule-body">
+      </tbody>
+    </table>
+  </div>
+
+  <div class="actions">
+    <button id="save-schedule-btn" class="btn-save">💾 Save Schedule</button>
+    <button id="clear-schedule-btn" class="btn-clear">🗑️ Clear All</button>
+  </div>
+
+  <footer>© 2025 Academic Guide. All Rights Reserved.</footer>
+
+  <script src="/static/scripts/schedule.js"></script>
+</body>
+</html>
